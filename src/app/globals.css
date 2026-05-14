@@ -24,3 +24,57 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+.light {
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+.light .min-h-screen {
+  background-color: #f8fafc !important;
+}
+
+.light aside {
+  background-color: #ffffff !important;
+  border-color: #e2e8f0 !important;
+}
+
+.light main {
+  background-color: #f8fafc !important;
+}
+
+.light .bg-zinc-900 {
+  background-color: #ffffff !important;
+}
+
+.light .bg-zinc-800 {
+  background-color: #f1f5f9 !important;
+}
+
+.light .border-zinc-800 {
+  border-color: #e2e8f0 !important;
+}
+
+.light .border-zinc-700 {
+  border-color: #cbd5e1 !important;
+}
+
+.light .text-white {
+  color: #0f172a !important;
+}
+
+.light .text-zinc-400 {
+  color: #475569 !important;
+}
+
+.light .text-zinc-500 {
+  color: #64748b !important;
+}
+
+.light .text-zinc-600 {
+  color: #94a3b8 !important;
+}
+
+.light .hover\:bg-zinc-800:hover {
+  background-color: #f1f5f9 !important;
+}
